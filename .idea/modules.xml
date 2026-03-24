@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/10moEjercicio/10moEjercicio.iml" filepath="$PROJECT_DIR$/10moEjercicio/10moEjercicio.iml" />
+      <module fileurl="file://$PROJECT_DIR$/1erEjercicio.iml" filepath="$PROJECT_DIR$/1erEjercicio.iml" />
+      <module fileurl="file://$PROJECT_DIR$/2doEjercicio/2doEjercicio.iml" filepath="$PROJECT_DIR$/2doEjercicio/2doEjercicio.iml" />
+      <module fileurl="file://$PROJECT_DIR$/3erEjercicio/3erEjercicio.iml" filepath="$PROJECT_DIR$/3erEjercicio/3erEjercicio.iml" />
+      <module fileurl="file://$PROJECT_DIR$/4toEjercicio/4toEjercicio.iml" filepath="$PROJECT_DIR$/4toEjercicio/4toEjercicio.iml" />
+      <module fileurl="file://$PROJECT_DIR$/5toEjercicio/5toEjercicio.iml" filepath="$PROJECT_DIR$/5toEjercicio/5toEjercicio.iml" />
+      <module fileurl="file://$PROJECT_DIR$/6toEjercicio/6toEjercicio.iml" filepath="$PROJECT_DIR$/6toEjercicio/6toEjercicio.iml" />
+      <module fileurl="file://$PROJECT_DIR$/7moEjercicio/7moEjercicio.iml" filepath="$PROJECT_DIR$/7moEjercicio/7moEjercicio.iml" />
+      <module fileurl="file://$PROJECT_DIR$/8voEjercicio/8voEjercicio.iml" filepath="$PROJECT_DIR$/8voEjercicio/8voEjercicio.iml" />
+      <module fileurl="file://$PROJECT_DIR$/9noEjercicio/9noEjercicio.iml" filepath="$PROJECT_DIR$/9noEjercicio/9noEjercicio.iml" />
+    </modules>
+  </component>
+</project>
